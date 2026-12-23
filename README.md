@@ -71,3 +71,9 @@ On an integrated AMD Radeon at 1024 × 768 and medium detail a frame takes about
 ## Rendering checks
 
 In development, run `await verify()` in the browser console. It compares the GPU surface with the CPU ground height, counts pixels that change when the terrain draw order is reversed (z-fighting), and counts pixels that change when the floating origin is re-anchored (jitter).
+
+## License and data credit
+
+The code is under the [MIT license](LICENSE).
+
+Topography: NASA / MGS / MOLA Science Team, MEGDR 128 px/degree (MGS-M-MOLA-5-MEGDR-L3-V1.0), via the [PDS Geosciences Node](https://pds-geosciences.wustl.edu/missions/mgs/mola.html). `public/mola_olympus.png` is cropped from it and converted to 16-bit PNG. The data is not covered by this repository's license. NASA does not endorse this project.
