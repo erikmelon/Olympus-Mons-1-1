@@ -11,6 +11,20 @@ npm test         # numeric checks of the terrain, physics and DEM reader
 
 Drag to look, scroll to zoom, WASD to move, double-click for mouse look. `1` `2` `3` switch between walk, rover and fly, `E` / `Q` climb and descend in fly mode, `H` hides the HUD.
 
+## Screenshots
+
+![Astronaut and rover on the caldera rim in low sun, with the rim's shadow reaching across the caldera floor](docs/screenshots/caldera-low-sun.jpg)
+
+| | |
+| --- | --- |
+| ![Basal scarp rising behind the astronaut and rover](docs/screenshots/approach.jpg)<br>Amazonis Planitia, 18 km from the basal scarp, 16:12 | ![Tilted horizon on the shield's flank](docs/screenshots/flank.jpg)<br>Mid-flank, 10 km above datum, 09:36 |
+| ![Summit caldera seen from its rim](docs/screenshots/caldera-rim.jpg)<br>Olympus Paterae rim, 20.7 km above datum, 14:36 | ![Caldera with frost in the shaded hollows](docs/screenshots/caldera-frost.jpg)<br>Morning frost in the caldera, 07:36 |
+| ![Whole caldera complex from the air against a dark sky](docs/screenshots/caldera-aerial.jpg)<br>The caldera in fly mode, 9 km above the ground | ![Blue glow around the setting sun](docs/screenshots/sunset.jpg)<br>Blue sunset on the plain, 17:45 |
+
+![The caldera rim with the telemetry, viewpoint and control panels](docs/screenshots/hud.jpg)
+
+Times are local solar time. All views use the MOLA heightmap at true vertical scale. The astronaut is 1.8 m tall and the rover 3 m long.
+
 ## Using real MOLA topography
 
 This folder already has the NASA heightmap installed in `public/`. Remove `mola_olympus.png` and `mola_olympus.json` to go back to the analytic model of the mountain. To rebuild the heightmap:
